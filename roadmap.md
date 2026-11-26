@@ -6,3 +6,4 @@
 - [x] Add optional phone-placeholder support and resolve existing Circle typecheck issue.
 - [x] Strengthen Circle page depth and apply the approved Founders Roundtable and Capital & Ventures descriptions.
 - [x] Verify build output and preview presentation, including the homepage waitlist submission state.
+- [ ] Add the CoppahandGold Foundation page, classroom image, navigation link, and working Foundation email signup.

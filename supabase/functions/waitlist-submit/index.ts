@@ -24,8 +24,10 @@ Deno.serve(async (req) => {
     const email = clean(body.email, 255);
     const phone = clean(body.phone, 50);
     const industry = clean(body.industry, 300);
+    const source = clean(body.source, 50);
+    const isFoundationUpdates = source === "foundation";
 
-    if (!first || !email || !isEmail(email)) {
+    if ((!first && !isFoundationUpdates) || !email || !isEmail(email)) {
       return new Response(JSON.stringify({ error: "Please share your name and a valid email." }), {
         status: 400,
         headers: { ...corsHeaders, "Content-Type": "application/json" },
@@ -51,7 +53,7 @@ Deno.serve(async (req) => {
               fields: "userEnteredValue",
               rows: [
                 {
-                  values: [timestamp, first, last, email, phone, industry].map(cell),
+                  values: [timestamp, first, last, email, phone, industry || (isFoundationUpdates ? "Foundation updates" : "")].map(cell),
                 },
               ],
             },

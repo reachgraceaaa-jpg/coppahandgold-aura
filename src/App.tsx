@@ -7,6 +7,7 @@ import Index from "./pages/Index.tsx";
 import Events from "./pages/Events.tsx";
 import Circle from "./pages/Circle.tsx";
 import Psychle from "./pages/Psychle.tsx";
+import Foundation from "./pages/Foundation.tsx";
 import NotFound from "./pages/NotFound.tsx";
 import CustomCursor from "./components/CustomCursor";
 
@@ -25,6 +26,7 @@ const App = () => (
           <Route path="/events" element={<Events />} />
           <Route path="/circle" element={<Circle />} />
           <Route path="/psychle" element={<Psychle />} />
+          <Route path="/foundation" element={<Foundation />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>
