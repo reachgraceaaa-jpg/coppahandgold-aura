@@ -12,7 +12,7 @@ const Navigation = () => {
           <Link to="/" className="text-foreground transition-opacity hover:opacity-70">Home</Link>
           <Link to="/events" className="text-foreground transition-opacity hover:opacity-70">Experience</Link>
           <Link to="/circle" className="text-foreground transition-opacity hover:opacity-70">Circle</Link>
-          <Link to="/foundation" className="text-foreground transition-opacity hover:opacity-70">Foundation</Link>
+          <Link to="/impact" className="text-foreground transition-opacity hover:opacity-70">Impact</Link>
         </div>
         {pathname !== "/circle" && <Link to="/events" className="btn-teal-outline hidden lg:inline-flex px-5 py-3 text-[0.62rem]">View experience calendar</Link>}
       </nav>
